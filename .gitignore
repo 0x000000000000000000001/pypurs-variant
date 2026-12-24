@@ -8,3 +8,7 @@
 npm-debug.log
 .psa-stash
 .spago
+.spago/
+__pycache__/
+.pytest_cache/
+.venv/
